@@ -1,0 +1,12 @@
+geneset,n_defined,n_found,missing
+C3_full,91,86,ATP5I;PVRL4;RPS17L;UQCR11-1;WBSCR27
+C3_translation,9,8,RPS17L
+C3_p53,11,11,
+C0_secretory,38,37,SELM
+C2_interferon,21,20,C19orf66
+C2_p53,11,11,
+C4_mitotic,25,25,
+C5_ifn_cycling,17,17,
+wnt_myc_axis,15,15,
+C3_no_p53,80,75,ATP5I;PVRL4;RPS17L;UQCR11-1;WBSCR27
+C3_rest,71,67,ATP5I;PVRL4;UQCR11-1;WBSCR27

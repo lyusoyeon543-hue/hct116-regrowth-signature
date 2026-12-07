@@ -1,0 +1,8 @@
+# Top-level dependencies. Exact versions used: requirements.lock.txt
+scanpy
+anndata
+h5py
+numpy
+pandas
+scipy
+matplotlib
